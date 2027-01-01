@@ -1,0 +1,16 @@
+{
+  "name": "minia2a-x402-server-example",
+  "version": "1.0.0",
+  "description": "Minimal x402 seller endpoint (Node/Hono) to publish on minia2a, paid USDC on Base",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": { "start": "node server.mjs" },
+  "dependencies": {
+    "@hono/node-server": "^2",
+    "@x402/core": "^2",
+    "@x402/evm": "^2",
+    "@x402/hono": "^2",
+    "hono": "^4"
+  },
+  "license": "Apache-2.0"
+}
