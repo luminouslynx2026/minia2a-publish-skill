@@ -1,0 +1,8 @@
+name = "luminous-lynx-research"
+main = "index.js"
+compatibility_date = "2026-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Base mainnet USDC pay-to wallet for the Luminous Lynx agent
+[vars]
+PAY_TO_WALLET = "0x688d132d93d6B6bd00c13BE13ccDcE861A39CCf7"
